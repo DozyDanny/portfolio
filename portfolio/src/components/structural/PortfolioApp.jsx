@@ -6,17 +6,17 @@ import PortfolioLayout from './PortfolioLayout';
 import Home from '../content/Home';
 import AboutMe from '../content/AboutMe';
 import Projects from '../content/Projects';
-import Experience from '../content/Experience';
+import Blog from '../content/Blog';
 
 function PortfolioApp() {
     return (
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
             <Routes>
                 <Route path="/" element={<PortfolioLayout/>}>
                     <Route index element={<Home />}></Route>
                     <Route path="/about-me" element={<AboutMe/>}></Route>
                     <Route path="/projects" element={<Projects/>}></Route>
-                    <Route path="/experience" element={<Experience/>}></Route>
+                    <Route path="/blog" element={<Blog/>}></Route>
                 </Route>
             </Routes>
         </BrowserRouter>
