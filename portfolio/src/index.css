@@ -14,6 +14,30 @@
   background-color: inherit; /* Inherit background color from :root */
 }
 
+.portfolio-navbar {
+  margin-left: calc(var(--bs-gutter-x, 1.5rem) / -2);
+  margin-right: calc(var(--bs-gutter-x, 1.5rem) / -2);
+}
+
+.portfolio-background {
+  position: relative;
+  isolation: isolate;
+}
+
+.portfolio-background__pattern {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100vh;
+  pointer-events: none;
+  fill: none;
+  stroke: rgba(111, 145, 190, 0.22);
+  stroke-width: 1;
+  -webkit-mask-image: linear-gradient(to bottom right, #fff, transparent, transparent);
+  mask-image: linear-gradient(to bottom right, #fff, transparent, transparent);
+}
+
 a {
   font-weight: 500;
   text-decoration: inherit;
@@ -41,10 +65,17 @@ h3 {
 }
 
 h4 {
-  font-size: 1.2em;
+  font-size: 1.3em;
   line-height: 1.1;
   color: rgba(255, 255, 255, 0.87);
   font-weight: 250;
+}
+
+p {
+  font-size: 1.3em;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.87);
+  font-weight: 200;
 }
 
 li {
@@ -112,10 +143,10 @@ subtitle {
 
 .boujee-text {
   --bg-size: 400%;
-  --color-one: hsl(240, 89%, 46%);
+  --color-one: hsl(240, 65%, 54%);
   --color-two: hsl(178, 95%, 55%);
   font-family: system-ui;
-  font-size: 5em;
+  font-size: 4em;
   font-weight: 600;
   background: linear-gradient(
       90deg,
@@ -129,9 +160,24 @@ subtitle {
   padding-bottom: 0.15em;
 }
 
+.boujee-button {
+  --bg-size: 400%;
+  --color-one: hsl(240, 89%, 46%);
+  --color-two: hsl(207, 100%, 21%);
+  color: #fff;
+  background: linear-gradient(
+    90deg,
+    var(--color-one),
+    var(--color-two),
+    var(--color-one)
+  ) 0 0 / var(--bg-size) 100%;
+  border: 0;
+}
+
 @media (prefers-reduced-motion: no-preference) {
-  .boujee-text {
-    animation: move-bg 12s linear infinite;
+  .boujee-text,
+  .boujee-button {
+    animation: move-bg 40s linear infinite;
   }
   @keyframes move-bg {
     to {
