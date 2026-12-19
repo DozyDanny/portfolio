@@ -68,7 +68,7 @@ export default function Home()
     }, [windowDimensions]);
 
     return <>
-        <Container ref={heroRef} style={{height: `${windowDimensions.height - navbarheight - roughheightofarrow}px`, alignContent: 'center'}}>
+        <Container ref={heroRef} style={{height: `${windowDimensions.height - navbarheight /*- roughheightofarrow*/ }px`, alignContent: 'center'}}>
             <h1 className="boujee-text">Daniel Hungness</h1>
             <h3>Software Engineer focusing on Business Automation and Application Development</h3>
             <subtitle>Skills including</subtitle>
@@ -83,7 +83,7 @@ export default function Home()
             </ul>
         </Container>
 
-        {!isHeroOverflowing && <Container style={{alignContent: 'center'}}>
+        /* {!isHeroOverflowing && <Container style={{alignContent: 'center'}}>
             <button
                 onClick={handleScroll}
                 style={{
@@ -99,7 +99,7 @@ export default function Home()
                 >
                 <ArrowSmallDownIcon />
             </button>
-        </Container>}
+        </Container>} */
 
         <Container style={{paddingTop: 100}}>
             <h1 className="boujee-text" style={{paddingTop: 40}}>Projects</h1>
