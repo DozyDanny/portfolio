@@ -1,5 +1,4 @@
-import React from "react";
-import { Nav, Navbar, Tooltip } from "react-bootstrap";
+import { Nav, Navbar } from "react-bootstrap";
 import { Link, Outlet } from "react-router-dom";
 import '../../index.css';
 import Container from 'react-bootstrap/Container';
@@ -11,7 +10,7 @@ import projectsIcon from "../../assets/216184_edit_icon.svg"
 import blogIcon from "../../assets/216422_list_th_icon.svg"
 import aboutMeIcon from "../../assets/216498_user_icon.svg"
 
-function PortfolioLayout(props) {
+function PortfolioLayout() {
 
     const [isMobile, setIsMobile] = useState(() => window.innerWidth < 675)
  

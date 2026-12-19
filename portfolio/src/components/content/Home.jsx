@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 import ConnectFourImage from "../../assets/connectfour.png"
 import MazeImage from "../../assets/maze.png"
 import CalculatorImage from "../../assets/graphingcalculator.jpg"
-import { Row, Col, Button, Card, CardTitle, CardBody, CardImg } from "react-bootstrap";
+import { Row, Col, Button, Card, CardBody, CardImg } from "react-bootstrap";
 
 const navbarheight = 94
 
@@ -44,7 +44,7 @@ function handleScroll() {
   }
 
 
-export default function Home(props)
+export default function Home()
 {
     const [windowDimensions, setWindowDimensions] = useState(getWindowDimensions());
 
@@ -223,6 +223,6 @@ export default function Home(props)
             
             <h1 style={{paddingBottom: 300}}></h1>
         </Container>
-        <h4 style={{textAlign: 'center'}}>🐊 <span style={{fontFamily: 'monospace'}}>You've made it to the bottom!</span></h4>
+        <h4 style={{textAlign: 'center'}}>🐊 <span style={{fontFamily: 'monospace'}}>You&apos;ve made it to the bottom!</span></h4>
     </>
 }

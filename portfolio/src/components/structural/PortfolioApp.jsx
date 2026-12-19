@@ -1,6 +1,4 @@
-import React, { useEffect, useState } from 'react';
-import {BrowserRouter, Route, Routes } from 'react-router-dom';
-import {Outlet} from "react-router-dom";
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 
 import PortfolioLayout from './PortfolioLayout';
 import Home from '../content/Home';

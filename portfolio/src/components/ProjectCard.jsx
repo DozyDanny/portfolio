@@ -1,5 +1,6 @@
 import Col from 'react-bootstrap/Col';
-import { Card, CardTitle, CardBody, CardImg } from "react-bootstrap";
+import PropTypes from 'prop-types';
+import { Button, Card, CardTitle, CardBody, CardImg } from "react-bootstrap";
 
 const ProjectCard = (props) => {
     return (
@@ -20,5 +21,12 @@ const ProjectCard = (props) => {
         </Col>
     );
 }
+
+ProjectCard.propTypes = {
+    id: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
+    image: PropTypes.string.isRequired,
+    name: PropTypes.string.isRequired,
+    description: PropTypes.string.isRequired,
+};
 
 export default ProjectCard;

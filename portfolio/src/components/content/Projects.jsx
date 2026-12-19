@@ -1,9 +1,9 @@
 import ConnectFourImage from "../../assets/connectfour.png"
 import MazeImage from "../../assets/maze.png"
 import CalculatorImage from "../../assets/graphingcalculator.jpg"
-import { Row, Col, Button, Card, CardTitle, CardBody, CardImg } from "react-bootstrap";
+import { Row, Col, Button, Card, CardBody, CardImg } from "react-bootstrap";
 
-export default function Projects(props)
+export default function Projects()
 {
     const handleConnectFourRedirect = () => {
         window.open("https://github.com/DozyDanny/Connect4", "_blank");
@@ -19,7 +19,7 @@ export default function Projects(props)
 
     return <>
         <h1 className="boujee-text" style={{paddingTop: 40}}>Projects</h1>
-        <h3 style={{marginBottom: '0.8em'}}>Games, desktop apps, and other projects I've made over the years. Primarily focused on interactive things</h3>
+        <h3 style={{marginBottom: '0.8em'}}>Games, desktop apps, and other projects I&apos;ve made over the years. Primarily focused on interactive things</h3>
         <Row>
             <Col sm={12} md={6} lg={4} style={{ marginBottom: '1em' }}>
                 <Card style={{ height: '100%', backgroundColor: "#0d1322"}}>
