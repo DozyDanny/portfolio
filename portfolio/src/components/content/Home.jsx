@@ -1,5 +1,5 @@
 import "../../index.css";
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useLayoutEffect, useRef } from 'react';
 import { Container } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 import ConnectFourImage from "../../assets/connectfour.png"
@@ -47,7 +47,8 @@ function handleScroll() {
 export default function Home()
 {
     const [windowDimensions, setWindowDimensions] = useState(getWindowDimensions());
-
+    const [isHeroOverflowing, setIsHeroOverflowing] = useState(false);
+    const heroRef = useRef(null);
 
 
     useEffect(() => {
@@ -59,8 +60,15 @@ export default function Home()
         return () => window.removeEventListener('resize', handleResize);
     }, []);
 
+    useLayoutEffect(() => {
+        const hero = heroRef.current;
+        if (hero) {
+            setIsHeroOverflowing(hero.scrollHeight > hero.clientHeight);
+        }
+    }, [windowDimensions]);
+
     return <>
-        <Container style={{height: `${windowDimensions.height - navbarheight - roughheightofarrow}px`, alignContent: 'center'}}>
+        <Container ref={heroRef} style={{height: `${windowDimensions.height - navbarheight - roughheightofarrow}px`, alignContent: 'center'}}>
             <h1 className="boujee-text">Daniel Hungness</h1>
             <h3>Software Engineer focusing on Business Automation and Application Development</h3>
             <subtitle>Skills including</subtitle>
@@ -75,7 +83,7 @@ export default function Home()
             </ul>
         </Container>
 
-        <Container style={{alignContent: 'center'}}>
+        {!isHeroOverflowing && <Container style={{alignContent: 'center'}}>
             <button
                 onClick={handleScroll}
                 style={{
@@ -91,7 +99,7 @@ export default function Home()
                 >
                 <ArrowSmallDownIcon />
             </button>
-        </Container>
+        </Container>}
 
         <Container style={{paddingTop: 100}}>
             <h1 className="boujee-text" style={{paddingTop: 40}}>Projects</h1>
