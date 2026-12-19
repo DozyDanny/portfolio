@@ -83,23 +83,23 @@ export default function Home()
             </ul>
         </Container>
 
-        /* {!isHeroOverflowing && <Container style={{alignContent: 'center'}}>
-            <button
-                onClick={handleScroll}
-                style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '6px',
-                    background: 'none',
-                    border: 'none',
-                    padding: 0,
-                    color: '#fff',
-                    margin: '0 auto'
-                }}
-                >
-                <ArrowSmallDownIcon />
-            </button>
-        </Container>} */
+        // {!isHeroOverflowing && <Container style={{alignContent: 'center'}}>
+        //     <button
+        //         onClick={handleScroll}
+        //         style={{
+        //            display: 'flex',
+        //             alignItems: 'center',
+        //             gap: '6px',
+        //             background: 'none',
+        //             border: 'none',
+        //             padding: 0,
+        //             color: '#fff',
+        //             margin: '0 auto'
+        //         }}
+        //         >
+        //         <ArrowSmallDownIcon />
+        //     </button>
+        // </Container>}
 
         <Container style={{paddingTop: 100}}>
             <h1 className="boujee-text" style={{paddingTop: 40}}>Projects</h1>
