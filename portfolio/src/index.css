@@ -105,15 +105,17 @@ li {
   line-height: 1.1;
   color: rgba(255, 255, 255, 0.87);
   font-weight: 220;
-  padding-bottom: 0.5em
+  padding-bottom: 0.5em;
 }
 
 subtitle {
+  display: block;
   font-size: 1.1em;
   line-height: 1.1;
   color: rgba(255, 255, 255, 0.426);
   font-weight: 200;
   font-style: italic;
+  padding-bottom: 0.4em;
 }
 
 /* width */
