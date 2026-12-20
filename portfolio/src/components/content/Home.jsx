@@ -234,10 +234,6 @@ export default function Home()
                         </div>
                     </Col>
                 </Row>
-                <subtitle>C#, .NET</subtitle>
-                <ul>
-                    <li>Continuing on the Life Products team</li>
-                </ul>
             </Col>
 
 
