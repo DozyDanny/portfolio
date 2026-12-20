@@ -154,9 +154,9 @@ export default function Home()
 
         <Container style={{paddingTop: 100}}>
             <h1 style={{paddingTop: 40, paddingBottom: 30}} className="boujee-text">Experience</h1>
-            <Button className="boujee-button">View Resume as PDF</Button>
+            {/* <Button className="boujee-button">View Resume as PDF</Button> */}
 
-            <h2 style={{paddingBottom: 17, paddingTop: 38}}>TruStage</h2>
+            <h2 style={{paddingBottom: 17, paddingTop: 0}}>TruStage</h2>
 
             <Col style={{paddingLeft: 60}}>
                 <Row>
@@ -221,16 +221,29 @@ export default function Home()
                 </ul>
             </Col>
 
-            
-            <h1 style={{paddingTop: 50, paddingBottom: 30}}>Education</h1>
-            <h2>University of Wisconsin-Madison</h2>
-            <h3>B.S. in Computer Science</h3>
-            <subtitle>2020-2024</subtitle>
+            <h2 style={{paddingBottom: 17}}>University of Wisconsin-Madison</h2>
+
+            <Col style={{paddingLeft: 60}}>
+                <Row>
+                    <Col>
+                        <h3>B.S. in Computer Science</h3>
+                    </Col>
+                    <Col>
+                        <div style={{ textAlign: 'right' }}>
+                            <subtitle>2020 - 2024</subtitle>
+                        </div>
+                    </Col>
+                </Row>
+                <subtitle>C#, .NET</subtitle>
+                <ul>
+                    <li>Continuing on the Life Products team</li>
+                </ul>
+            </Col>
 
 
             
             <h1 style={{paddingBottom: 300}}></h1>
         </Container>
-        <h4 style={{textAlign: 'center'}}>🐊 <span style={{fontFamily: 'monospace'}}>You&apos;ve made it to the bottom!</span></h4>
+        <h4 style={{textAlign: 'center'}}>🐊 <span style={{fontFamily: 'monospace'}}>You've made it to the bottom!</span></h4>
     </>
 }
