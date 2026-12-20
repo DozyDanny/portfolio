@@ -68,7 +68,7 @@ export default function Home()
     }, [windowDimensions]);
 
     return <>
-        <Container ref={heroRef} style={{height: `${windowDimensions.height - navbarheight /*- roughheightofarrow*/ }px`, alignContent: 'center'}}>
+        <Container ref={heroRef} style={{height: `calc(100svh - 94px)`, alignContent: 'center'}}>
             <h1 className="boujee-text">Daniel Hungness</h1>
             <h3>Software Engineer focusing on Business Automation and Application Development</h3>
             <subtitle>Skills including</subtitle>
