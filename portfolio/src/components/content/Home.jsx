@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom';
 import ConnectFourImage from "../../assets/connectfour.png"
 import MazeImage from "../../assets/maze.png"
 import CalculatorImage from "../../assets/graphingcalculator.jpg"
+import WebsiteImage from "../../assets/website.png"
 import { Row, Col, Button, Card, CardBody, CardImg } from "react-bootstrap";
 
 const navbarheight = 94
@@ -37,7 +38,7 @@ export const ArrowSmallDownIcon = (props) => (
 
 function handleScroll() {
     window.scroll({
-      top: window.innerHeight,
+      top: window.innerHeight - navbarheight,
       left: 0, 
       behavior: 'smooth',
     });
@@ -104,7 +105,7 @@ export default function Home()
         <Container style={{paddingTop: 100}}>
             <h1 className="boujee-text" style={{paddingTop: 40}}>Projects</h1>
             <Row>
-                <Col sm={4} md={2} style={{ marginBottom: '1em' }}>
+                <Col sm={6} md={3} style={{ marginBottom: '1em' }}>
                     <Card as={Link} to="/projects" style={{ height: '100%', backgroundColor: "#0d1322"}}>
                         <CardImg
                             alt="Graphing Calculator"
@@ -113,11 +114,24 @@ export default function Home()
                             top
                         />
                         <CardBody>
-                            <h4>Graphing Calculator</h4>
+                            <p>Graphing Calculator</p>
                         </CardBody>
                     </Card>
                 </Col>
-                <Col sm={4} md={2} style={{ marginBottom: '1em' }}>
+                <Col sm={6} md={3} style={{ marginBottom: '1em' }}>
+                    <Card as={Link} to="/projects" style={{ height: '100%', backgroundColor: "#0d1322"}}>
+                        <CardImg
+                            alt="Graphing Calculator"
+                            src={WebsiteImage}
+                            style={{ height: '7rem', objectFit: 'cover' }}
+                            top
+                        />
+                        <CardBody>
+                            <p>Portfolio Website</p>
+                        </CardBody>
+                    </Card>
+                </Col>
+                <Col sm={6} md={3} style={{ marginBottom: '1em' }}>
                     <Card as={Link} to="/projects" style={{ height: '100%', backgroundColor: "#0d1322"}}>
                         <CardImg
                             alt="ConnectFour"
@@ -126,11 +140,11 @@ export default function Home()
                             top
                         />
                         <CardBody>
-                            <h4>Connect Four</h4>
+                            <p>Connect Four</p>
                         </CardBody>
                     </Card>
                 </Col>
-                <Col sm={4} md={2} style={{ marginBottom: '1em' }}>
+                <Col sm={6} md={3} style={{ marginBottom: '1em' }}>
                     <Card as={Link} to="/projects" style={{ height: '100%', backgroundColor: "#0d1322"}}>
                         <CardImg
                             alt="Maze Solver"
@@ -139,15 +153,11 @@ export default function Home()
                             top
                         />
                         <CardBody>
-                            <h4>Maze Solver</h4>
+                            <p>Maze Solver</p>
                         </CardBody>
                     </Card>
                 </Col>
-                <Col sm={4} md={2} style={{ marginBottom: '1em' }}>
-                    <h2>More coming soon!</h2>
-                </Col>
             </Row>
-            <Button className="boujee-button">MORE DETAILS ↗</Button>
 
 
         </Container>
@@ -185,7 +195,7 @@ export default function Home()
                 </Row>
                 <subtitle>C#, .NET</subtitle>
                 <ul>
-                    <li>Continuing on the Life Products team</li>
+                    <li>Working on the Life Products team</li>
                 </ul>
                 <Row>
                     <Col>

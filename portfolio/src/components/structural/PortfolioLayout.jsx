@@ -6,8 +6,8 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { useEffect, useState } from "react";
 import homeIcon from "../../assets/216242_home_icon.svg"
-import projectsIcon from "../../assets/216184_edit_icon.svg"
-import blogIcon from "../../assets/216422_list_th_icon.svg"
+import blogIcon from "../../assets/216184_edit_icon.svg"
+import projectsIcon from "../../assets/216422_list_th_icon.svg"
 import aboutMeIcon from "../../assets/216498_user_icon.svg"
 
 function PortfolioLayout() {
@@ -58,7 +58,7 @@ function PortfolioLayout() {
                         
                     </Nav>
                 </Navbar>
-                <Row className="justify-content-center"> {/* Center align content */}
+                <Row className="justify-content-center portfolio-content"> {/* Center align content */}
                     <Col sm={12} md={10} lg={8} xl={6}>
                         <Outlet /> {/* Render nested routes here */}
                     </Col>

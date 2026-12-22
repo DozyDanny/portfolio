@@ -35,8 +35,19 @@
 }
 
 .portfolio-background {
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
   position: relative;
   isolation: isolate;
+}
+
+.portfolio-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
 }
 
 .portfolio-background__pattern {
