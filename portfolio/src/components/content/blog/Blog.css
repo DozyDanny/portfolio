@@ -51,6 +51,21 @@
   padding-top: 1rem;
 }
 
+.blog-article__content br {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.blog-article__content a {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.blog-article__content blockquote,
+.blog-article__content blockquote p {
+  color: rgba(255, 255, 255, 0.62);
+}
+
 .blog-article__content h2,
 .blog-article__content h3 {
   margin-top: 1.75rem;
@@ -60,6 +75,16 @@
 .blog-article__content ul,
 .blog-article__content ol {
   margin-bottom: 1rem;
+}
+
+.blog-article__content pre {
+  color: rgba(186, 186, 186, 0.92);
+  font-size: 1em;
+}
+
+.blog-article__content pre code {
+  color: inherit;
+  font-size: inherit;
 }
 
 .blog-post-card a:focus-visible,
